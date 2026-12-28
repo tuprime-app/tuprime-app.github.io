@@ -1,0 +1,35 @@
+
+html[data-theme] section.ok{padding:72px 0 96px}
+.ok .box{max-width:620px;margin:0 auto;text-align:center;border-radius:28px;padding:44px 38px}
+html[data-theme=claro] .ok .box{background:#fff;border:1px solid rgba(6,22,44,.07);box-shadow:0 20px 60px rgba(6,22,44,.08)}
+html[data-theme=oscuro] .ok .box{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1)}
+.ok .mk{width:72px;height:72px;border-radius:22px;margin:0 auto 22px;display:flex;align-items:center;justify-content:center;background:rgba(19,216,209,.16);color:var(--tq)}
+html[data-theme=claro] .ok .mk{color:var(--tqt)}
+.ok .mk.n{background:rgba(127,140,160,.16);color:#7f8ca0}
+.ok h1{font-size:clamp(30px,5vw,44px);margin-bottom:14px;text-wrap:balance}
+.ok p,.ok li{font-size:17px;line-height:1.55}
+html[data-theme=claro] .ok p,html[data-theme=claro] .ok li{color:#44566C}
+html[data-theme=oscuro] .ok p,html[data-theme=oscuro] .ok li{color:#A9B9CC}
+.ok ul{list-style:none;padding:0;margin:18px 0;text-align:left;display:grid;gap:10px}
+.ok li{padding:12px 14px 12px 40px;border-radius:14px;position:relative}
+html[data-theme=claro] .ok li{background:#F3F8FB}html[data-theme=oscuro] .ok li{background:rgba(255,255,255,.04)}
+.ok li:before{content:"";position:absolute;left:16px;top:21px;width:8px;height:8px;border-radius:4px;background:var(--tq)}
+.ok strong{color:inherit}html[data-theme=claro] .ok strong{color:var(--night)}html[data-theme=oscuro] .ok strong{color:var(--soft)}
+.ok a{color:var(--tq);font-weight:650}html[data-theme=claro] .ok a{color:var(--tqt)}
+.ok .tf{margin-top:22px;display:flex;gap:14px;align-items:center;text-align:left;border-radius:18px;padding:16px}
+html[data-theme=claro] .ok .tf{background:linear-gradient(160deg,#ffffff,#eef7fb);border:1px solid rgba(6,22,44,.07)}
+html[data-theme=oscuro] .ok .tf{background:rgba(19,216,209,.08);border:1px solid rgba(19,216,209,.2)}
+.ok .tf p{font-size:15px;margin:0}
+.ok .fine{font-size:14px;margin-top:18px}
+@media (max-width:820px){html[data-theme] section.ok{padding:28px 0 48px}.ok .box{padding:30px 20px;border-radius:24px}}
+
+
+/* Campos reales (la maqueta los dibuja con <span class="box">) */
+.chk input[type=checkbox]{width:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--tq)}
+.f2 input:focus{outline:none;border-color:var(--tq)!important;box-shadow:0 0 0 4px rgba(19,216,209,.18)}
+.go:focus-visible,.qa summary:focus-visible,.pl summary:focus-visible{outline:3px solid var(--tq);outline-offset:3px}
+.pl{margin-top:4px}.pl summary{list-style:none;cursor:pointer;font-size:12.5px;font-weight:650;display:inline-flex;gap:4px;align-items:center}
+.pl summary::-webkit-details-marker{display:none}.pl[open] summary svg{transform:rotate(180deg)}.pl summary svg{width:14px;height:14px}
+.pl .capa{margin-top:8px}
+html[data-theme=claro] .osc,html[data-theme=oscuro] .clr{display:none}
+.ok form{margin:22px 0 0}.ok .go{max-width:360px;height:54px;border-radius:27px;border:0;width:100%;background:var(--tq);color:var(--night);font-family:inherit;font-weight:700;font-size:17px;box-shadow:0 12px 30px rgba(19,216,209,.35);cursor:pointer}
