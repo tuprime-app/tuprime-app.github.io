@@ -7,7 +7,7 @@ const W={
  title:['Dein bestes Ich beginnt ','heute.'],
  lead:'Gewohnheiten, Aufgaben, Notizen, Ziele, Lernen, Fitness und dein Kalender in einer App. Ohne Werbung und ohne Tracking. Für iPhone, iPad, Mac und Apple Watch.',
  motto:'Deine Zeit. Deine Ziele. Dein bestes Ich.',
- cta:'Zur Beta anmelden',cta2:'Was alles drin ist',
+ cta:'Beta erhalten',cta2:'Was alles drin ist',
  mods:[
   ['home','Start','Dein Tag auf einem Bildschirm: was heute ansteht, ohne zwischen Apps zu springen.','iphone-1'],
   ['habit','Gewohnheiten','Täglich oder an bestimmten Tagen, mit einem Ziel in Anzahl, Zeit oder Menge. Halte deine Serie und erhalte Erinnerungen zu deiner Uhrzeit.','iphone-2'],

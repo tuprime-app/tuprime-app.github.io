@@ -9,7 +9,7 @@ const W={
  title:['Tu mejor versión empieza ','hoy.'],
  lead:'Hábitos, tareas, notas, objetivos, estudios, gimnasio y tu calendario en una sola app. Sin anuncios y sin rastreo. Para iPhone, iPad, Mac y Apple Watch.',
  motto:'Tu tiempo. Tus objetivos. Tu mejor versión.',
- cta:'Apúntate a la beta',cta2:'Ver qué incluye',
+ cta:'Recibir la beta',cta2:'Ver qué incluye',
  /* Módulos: frases de la descripción aprobada (ficha v3 §1.4), acortadas sin añadir promesas */
  mods:[
   ['home','Inicio','Tu día en una pantalla: lo que toca hoy, sin saltar de una app a otra.','iphone-1'],

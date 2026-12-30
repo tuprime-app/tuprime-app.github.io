@@ -7,7 +7,7 @@ const W={
  title:['Sua melhor versão começa ','hoje.'],
  lead:'Hábitos, tarefas, notas, metas, estudos, academia e seu calendário em um só app. Sem anúncios e sem rastreamento. Para iPhone, iPad, Mac e Apple Watch.',
  motto:'Seu tempo. Suas metas. Sua melhor versão.',
- cta:'Entre no beta',cta2:'Ver o que inclui',
+ cta:'Receber o beta',cta2:'Ver o que inclui',
  mods:[
   ['home','Início','Seu dia em uma tela: o que tem para hoje, sem pular de um app para outro.','iphone-1'],
   ['habit','Hábitos','Diários ou em dias específicos, com meta de vezes, tempo ou quantidade. Acompanhe sua sequência e receba lembretes no seu horário.','iphone-2'],

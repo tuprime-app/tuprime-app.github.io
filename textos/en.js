@@ -7,7 +7,7 @@ const W={
  title:['Your best self starts ','today.'],
  lead:'Habits, tasks, notes, goals, studies, gym, and your calendar in one app. No ads and no tracking. For iPhone, iPad, Mac, and Apple Watch.',
  motto:'Your time. Your goals. Your best self.',
- cta:'Join the beta',cta2:'See what’s included',
+ cta:'Get the beta',cta2:'See what’s included',
  mods:[
   ['home','Home','Your day on one screen: what’s up today, without jumping from one app to another.','iphone-1'],
   ['habit','Habits','Daily or on specific days, with a goal in times, time, or amount. Keep your streak going and get reminders at your time.','iphone-2'],

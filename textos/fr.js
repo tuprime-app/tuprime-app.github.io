@@ -7,7 +7,7 @@ const W={
  title:['Ta meilleure version commence ','aujourd’hui.'],
  lead:'Habitudes, tâches, notes, objectifs, études, sport et ton calendrier dans une seule app. Sans publicité et sans pistage. Pour iPhone, iPad, Mac et Apple Watch.',
  motto:'Ton temps. Tes objectifs. Ta meilleure version.',
- cta:'Rejoins la bêta',cta2:'Voir ce qui est inclus',
+ cta:'Recevoir la bêta',cta2:'Voir ce qui est inclus',
  mods:[
   ['home','Accueil','Ta journée sur un seul écran : ce qui t’attend aujourd’hui, sans passer d’une app à l’autre.','iphone-1'],
   ['habit','Habitudes','Quotidiennes ou certains jours, avec un objectif en nombre de fois, en temps ou en quantité. Suis ta série et reçois des rappels à ton heure.','iphone-2'],
